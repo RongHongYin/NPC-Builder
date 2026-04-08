@@ -8,6 +8,9 @@ description='''
 Spawns server-side fake players for AFK presence (spawn / kill / list).
 '''
 
+[[mixins]]
+config="${mod_id}.mixins.json"
+
 [[dependencies.${mod_id}]]
 modId="neoforge"
 type="required"

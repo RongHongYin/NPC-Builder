@@ -1,0 +1,12 @@
+{
+    "required":  true,
+    "minVersion":  "0.8",
+    "package":  "com.npcbuilder.npcbuilder.mixin",
+    "compatibilityLevel":  "JAVA_21",
+    "mixins":  [
+                   "SleepStatusMixin"
+               ],
+    "injectors":  {
+                      "defaultRequire":  1
+                  }
+}

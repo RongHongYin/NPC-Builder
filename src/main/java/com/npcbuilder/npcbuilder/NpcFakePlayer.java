@@ -23,4 +23,9 @@ public class NpcFakePlayer extends ServerPlayer {
         super.tick();
         this.doTick();
     }
+
+    @Override
+    public boolean isFakePlayer() {
+        return true;
+    }
 }
